@@ -14,3 +14,11 @@ All models are tuned with GridSearchCV and compared using accuracy, precision, r
 - Insulin_classification.ipynb: the full notebook (cleaning, training, comparison)
 
 For educational use only.
+
+## How to run
+
+1. Download `diabetic_data.csv` from Kaggle: https://www.kaggle.com/datasets/razanihababdellatif/diabetes-hospital-readmission-dataset
+2. Open `Insulin_classification.ipynb` (Logistic Regression + Decision Tree + GUI) or `Insulin_classification_2.ipynb` (SVM + Naive Bayes + GUI) in Google Colab using the "Open in Colab" button.
+3. Upload `diabetic_data.csv` to the Colab files panel.
+4. Run all cells from the top (Runtime > Run all).
+5. The GUI is in the last cell of each notebook. Enter the values and press Predict.
