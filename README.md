@@ -14,6 +14,11 @@ All models are tuned with GridSearchCV and compared using accuracy, precision, r
 - Insulin_classification.ipynb: the full notebook (cleaning, training, comparison)
 
 For educational use only.
+## Team Members
+
+| Name | GitHub Username | Role |
+|---|---|---|
+| Ahmed Reda | YOUR_GITHUB_USERNAME | Data Preprocessing |
 
 ## How to run
 
