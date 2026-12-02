@@ -18,7 +18,7 @@ For educational use only.
 
 | Name | GitHub Username | Role |
 |---|---|---|
-| Ahmed Reda | YOUR_GITHUB_USERNAME | Data Preprocessing |
+| Ahmed Reda |ahmedreda200006 | Data Preprocessing |
 
 ## How to run
 
