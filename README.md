@@ -18,6 +18,7 @@ For educational use only.
 
 | Name | GitHub Username | Role |
 |---|---|---|
+| Zeyad Gomaa | zeyaadd | Team leader |   
 | Ahmed Reda |ahmedreda200006 | Data Preprocessing |
 
 ## How to run
